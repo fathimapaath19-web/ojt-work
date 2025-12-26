@@ -1,0 +1,111 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-size: 18px;
+    background-color: #f5f5f5;
+}
+
+/* MAIN CONTAINER */
+.container {
+    background-color: rgb(254, 253, 253);
+    border-radius: 8px;
+    box-shadow: 0 25px 30px rgba(0, 0, 0, 0.2);
+    width: 50%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+/* IMAGE */
+.container img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* CHILD CONTAINER */
+.childcontainer {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* HEADING */
+.container h1 {
+    margin: 15px 0;
+}
+
+/* FORM */
+form {
+    line-height: 35px;
+}
+
+/* INPUTS */
+.input-box input {
+    width: 80%;
+    padding: 8px 5px;
+    border: none;
+    border-bottom: 1px solid black;
+    font-size: 16px;
+    outline: none;
+    background-color: transparent;
+}
+
+/* BUTTON */
+.login-btn {
+    width: 80%;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgba(216, 117, 134, 0.866);
+    color: aliceblue;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: rgb(167, 127, 153);
+}
+
+/* SIGN IN */
+.signin {
+    color: gray;
+    font-size: 16px;
+}
+
+.signin a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* 📱 MOBILE OPTIMIZATION (iPhone 14 Pro Max & smaller) */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .container img {
+        max-width: 280px;
+    }
+
+    .signin {
+        font-size: 15px;
+    }
+}
